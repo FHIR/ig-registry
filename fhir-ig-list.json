@@ -9798,11 +9798,11 @@
     "ci-build" : "http://build.fhir.org/ig/HL7/fhir-udap-security-ig",
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU 3 Ballot",
-      "ig-version" : "3.0.0-ballot",
-      "package" : "hl7.fhir.uv.fast-security#3.0.0-ballot",
+      "name" : "STU 3",
+      "ig-version" : "3.0.0",
+      "package" : "hl7.fhir.uv.fast-security#3.0.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://hl7.org/fhir/uv/fast-security/2026May"
+      "url" : "http://hl7.org/fhir/uv/fast-security/3.0.0"
     }]
   },
   {
