@@ -9415,14 +9415,14 @@
     "history" : "http://hl7.org/fhir/uv/aitransparency/history.html",
     "language" : ["en"],
     "canonical" : "http://hl7.org/fhir/uv/aitransparency",
-    "ci-build" : "http://build.fhir.org/ig/HL7/aitransparency-ig/branches/main/index.html",
+    "ci-build" : "http://build.fhir.org/ig/HL7/aitransparency-ig",
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU1 Ballot",
-      "ig-version" : "1.0.0-ballot",
-      "package" : "hl7.fhir.uv.aitransparency#1.0.0-ballot",
+      "name" : "STU1",
+      "ig-version" : "1.0.0",
+      "package" : "hl7.fhir.uv.aitransparency#1.0.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://hl7.org/fhir/uv/aitransparency/2026Jan"
+      "url" : "http://hl7.org/fhir/uv/aitransparency/1.0.0"
     }]
   },
   {
