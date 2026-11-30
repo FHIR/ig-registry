@@ -55,6 +55,8 @@
       "url": "https://raw.githubusercontent.com/FHIR/ig-registry/master/hl7-ee-tx-servers.json"
     },
     {
+      "disabled" : true,
+      "disabled-reason" : "The server is no longer responding to the monitoring server, and has not for a long time (GG, 2026-11-13)",
       "code": "hl7-cl",
       "name": "HL7 Chilean Terminology Server",
       "authority": "Published by HL7 Chile",
