@@ -10,6 +10,11 @@
   },
   "feeds": [
     {
+      "name": "Enigma Global eHealth FHIR Packages",
+      "url": "https://fhir.enigmaglobalhealth.com/package-feed.xml",
+      "errors": "info|enigmaglobalhealth_com"
+    },
+    {
       "name": "HL7.org FHIR Publications",
       "url": "https://hl7.org/fhir/package-feed.xml",
       "errors": "grahame|fhir_org",
