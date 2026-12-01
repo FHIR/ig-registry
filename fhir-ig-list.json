@@ -8446,11 +8446,11 @@
     "ci-build" : "http://build.fhir.org/ig/HL7/cds-hooks-library",
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU1",
-      "ig-version" : "1.0.1",
-      "package" : "hl7.fhir.uv.cds-hooks-library#1.0.1",
+      "name" : "R2 Normative Ballot",
+      "ig-version" : "2.0.0-ballot",
+      "package" : "hl7.fhir.uv.cds-hooks-library#2.0.0-ballot",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://cds-hooks.hl7.org/hooks/STU1"
+      "url" : "http://cds-hooks.hl7.org/hooks/2.0.0-202701-ballot"
     }]
   },
   {
