@@ -9146,6 +9146,7 @@
       "name" : "0.1.0",
       "ig-version" : "0.1.0",
       "package" : "fhir.astp.bhp#0.1.0#0.1.0",
+      "fhir-version" : ["4.0.1"],
       "url" : "http://fhir.org/guides/astp/bhp/0.1.0"
     }]
   },
