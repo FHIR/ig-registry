@@ -10882,10 +10882,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Draft",
-      "ig-version" : "0.2.1",
-      "package" : "enigmaglobalhealth.fhir.mips#0.2.1",
+      "ig-version" : "0.2.2",
+      "package" : "enigmaglobalhealth.fhir.mips#0.2.2",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://fhir.enigmaglobalhealth.com/0.2.1"
+      "url" : "https://fhir.enigmaglobalhealth.com/0.2.2"
     }]
   }]
 }
