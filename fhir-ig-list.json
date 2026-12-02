@@ -10870,5 +10870,23 @@
       "fhir-version" : ["4.0.1"],
       "url" : "http://fhir.org/guides/onc/bhp/0.2.0"
     }]
+    },
+  {
+    "name" : "Maritime International Patient Summary (MIPS)",
+    "category" : "Patient Summary",
+    "npm-name" : "enigmaglobalhealth.fhir.mips",
+    "description" : "FHIR definitions for the ship's context in an International Patient Summary for seafarers: vessel type, flag state, vessel status with its code system and value set, position date and time, persons on board, medical care on board, medical stores category, nearest medical care, communication method, the IMO ship number identifier system, and the MIPS document type code system. Published by Enigma Global eHealth. Draft, for test use.",
+    "authority" : "Enigma Global eHealth",
+    "country" : "uv",
+    "language" : ["en"],
+    "canonical" : "https://fhir.enigmaglobalhealth.com",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Draft",
+      "ig-version" : "0.2.2",
+      "package" : "enigmaglobalhealth.fhir.mips#0.2.2",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://fhir.enigmaglobalhealth.com/0.2.2"
+    }]
   }]
 }
