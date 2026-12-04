@@ -8338,10 +8338,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Releases Informative",
-      "ig-version" : "1.11.0",
-      "package" : "hl7.fhir.uv.tx-ecosystem#1.11.0",
+      "ig-version" : "1.12.0",
+      "package" : "hl7.fhir.uv.tx-ecosystem#1.12.0",
       "fhir-version" : ["5.0.0"],
-      "url" : "http://hl7.org/fhir/uv/tx-ecosystem/1.11.0"
+      "url" : "http://hl7.org/fhir/uv/tx-ecosystem/1.12.0"
     }]
   },
   {
@@ -10870,7 +10870,7 @@
       "fhir-version" : ["4.0.1"],
       "url" : "http://fhir.org/guides/onc/bhp/0.2.0"
     }]
-    },
+  },
   {
     "name" : "Maritime International Patient Summary (MIPS)",
     "category" : "Patient Summary",
