@@ -1,0 +1,6 @@
+{
+  "introduction" : "This JSON file list IGs that are allowed to have special code systems in them",
+  "package-id-list" : [
+    { "none.allowed.now" : "http://github.com/HL7/nothing" }
+  ]
+}
