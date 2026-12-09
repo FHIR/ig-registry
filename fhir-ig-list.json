@@ -10592,6 +10592,26 @@
     }]
   },
   {
+    "name" : "HL7 FHIR Implementation Guide: DK Hackathons",
+    "category" : "Hackathons",
+    "npm-name" : "hl7.fhir.dk.hackathons",
+    "description" : "A FHIR Implementation Guide for the Danish Hackathons community.",
+    "authority" : "HL7 Denmark",
+    "country" : "dk",
+    "history" : "http://hl7.dk/fhir/hackathons/history.html",
+    "language" : ["en"],
+    "canonical" : "http://hl7.dk/fhir/hackathons",
+    "ci-build" : "http://build.fhir.org/ig/hl7dk/dk-hackathons",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Release",
+      "ig-version" : "1.0.3",
+      "package" : "hl7.fhir.dk.hackathons#1.0.3",
+      "fhir-version" : ["4.0.1"],
+      "url" : "http://hl7.dk/fhir/hackathons/1.0.3"
+    }]
+  },
+  {
     "name" : "Generic Building Block IG NL",
     "category" : "National Base",
     "npm-name" : "nictiz.nl.gbb",
