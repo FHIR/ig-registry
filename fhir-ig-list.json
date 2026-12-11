@@ -10930,6 +10930,27 @@
     }]
   },
   {
+
+    "name" : "eHealth FHIR Glucose Monitoring Profiles for Belgium",
+    "category" : "National Base",
+    "npm-name" : "hl7.fhir.be.glucose-monitoring",
+    "description" : "eHealth FHIR Glucose Monitoring Profiles for Belgium",
+    "authority" : "eHealth Platform (BE)",
+    "country" : "be",
+    "history" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/history.html",
+    "language" : ["en"],
+    "canonical" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring",
+    "ci-build" : "http://build.fhir.org/ig/hl7-be/glucose-monitoring",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Trial Use",
+      "ig-version" : "1.0.0",
+	  "package" : "hl7.fhir.be.glucose-monitoring#1.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/1.0.0"
+    }]
+  },
+  {
     "name" : "eHealth Terminology package for Belgium",
     "category" : "National Base",
     "npm-name" : "hl7.fhir.be.terminology",
