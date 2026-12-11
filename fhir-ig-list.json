@@ -4925,10 +4925,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Trial Use",
-      "ig-version" : "1.0.0",
-      "package" : "hl7.fhir.be.patient-care#1.0.0",
+      "ig-version" : "1.2.0",
+      "package" : "hl7.fhir.be.patient-care#1.2.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/1.0.0"
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/1.2.0"
     }]
   },
   {
