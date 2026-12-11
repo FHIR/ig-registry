@@ -4925,10 +4925,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Trial Use",
-      "ig-version" : "1.0.0",
-      "package" : "hl7.fhir.be.patient-care#1.0.0",
+      "ig-version" : "1.2.0",
+      "package" : "hl7.fhir.be.patient-care#1.2.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/1.0.0"
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/1.2.0"
     }]
   },
   {
@@ -5114,10 +5114,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Trial Use",
-      "ig-version" : "1.2.1",
-      "package" : "hl7.fhir.be.allergy#1.2.1",
+      "ig-version" : "1.3.0",
+      "package" : "hl7.fhir.be.allergy#1.3.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/allergy/1.2.1"
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/allergy/1.3.0"
     }]
   },
   {
@@ -10930,6 +10930,7 @@
     }]
   },
   {
+
     "name" : "eHealth FHIR Glucose Monitoring Profiles for Belgium",
     "category" : "National Base",
     "npm-name" : "hl7.fhir.be.glucose-monitoring",
@@ -10944,9 +10945,29 @@
     "editions" : [{
       "name" : "Trial Use",
       "ig-version" : "1.0.0",
-      "package" : "hl7.fhir.be.glucose-monitoring#1.0.0",
+	  "package" : "hl7.fhir.be.glucose-monitoring#1.0.0",
       "fhir-version" : ["4.0.1"],
       "url" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/1.0.0"
+    }]
+  },
+  {
+    "name" : "eHealth Terminology package for Belgium",
+    "category" : "National Base",
+    "npm-name" : "hl7.fhir.be.terminology",
+    "description" : "eHealth FHIR Terminology package for Belgium",
+    "authority" : "eHealth Platform (BE)",
+    "country" : "be",
+    "history" : "https://www.ehealth.fgov.be/standards/fhir/terminology/history.html",
+    "language" : ["en"],
+    "canonical" : "https://www.ehealth.fgov.be/standards/fhir/terminology",
+    "ci-build" : "http://build.fhir.org/ig/hl7-be/terminology",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Trial Use",
+      "ig-version" : "1.0.0",
+      "package" : "hl7.fhir.be.terminology#1.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/1.0.0"
     }]
   }]
 }
