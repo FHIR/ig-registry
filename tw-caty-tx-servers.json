@@ -13,6 +13,9 @@
       "authoritative-valuesets": [
         "https://ts.caty.hdata.tw/ValueSet/*"
       ],
+      "exclusions" : [
+        "http://hl7.org/fhir/test/CodeSystem/*"
+      ],
       "fhirVersions": [
         {
           "version": "R4",
@@ -39,5 +42,3 @@
     }
   ]
 }
-
-
