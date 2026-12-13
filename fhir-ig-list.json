@@ -10908,5 +10908,25 @@
       "fhir-version" : ["6.0.0"],
       "url" : "http://hl7.org/fhir/uv/cg-incubator/1.0.0-202701-ballot"
     }]
+  },
+  {
+    "name" : "Molecular Definition Implementation Guide for Molecular Data Types",
+    "category" : "Diagnostics",
+    "npm-name" : "hl7.fhir.uv.molecular-definition-data-types",
+    "description" : "The Molecular Definition Data Types Implementation Guide defines profiles of the MolecularDefinition resource (Sequence, Allele, Variation, Haplotype, Genotype) to represent genomic data types. It is developed by the HL7 Clinical Genomics Work Group.",
+    "authority" : "HL7",
+    "country" : "uv",
+    "history" : "http://hl7.org/fhir/uv/molecular-definition-data-types/history.html",
+    "language" : ["en"],
+    "canonical" : "http://hl7.org/fhir/uv/molecular-definition-data-types",
+    "ci-build" : "http://build.fhir.org/ig/HL7/molecular-definition-data-types",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "STU 1 Ballot",
+      "ig-version" : "1.0.0-ballot1",
+      "package" : "hl7.fhir.uv.molecular-definition-data-types#1.0.0-ballot1",
+      "fhir-version" : ["6.0.0"],
+      "url" : "http://hl7.org/fhir/uv/molecular-definition-data-types/1.0.0-202701-ballot1"
+    }]
   }]
 }
