@@ -10928,5 +10928,25 @@
       "fhir-version" : ["6.0.0"],
       "url" : "http://hl7.org/fhir/uv/molecular-definition-data-types/1.0.0-202701-ballot1"
     }]
+  },
+  {
+    "name" : "MII IG Meta",
+    "category" : "Research",
+    "npm-name" : "de.medizininformatikinitiative.kerndatensatz.meta",
+    "description" : "The Meta module contains foundational artifacts used by all other MII implementation guides.",
+    "authority" : "Medical Informatics Initiative (MII)",
+    "country" : "de",
+    "history" : "https://medizininformatik-initiative.github.io/kerndatensatz-meta/history.html",
+    "language" : ["en", "de"],
+    "canonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta",
+    "ci-build" : "https://medizininformatik-initiative.github.io/kerndatensatz-meta/branches/dev",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "2027",
+      "ig-version" : "2027.0.0",
+      "package" : "de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0"
+    }]
   }]
 }
