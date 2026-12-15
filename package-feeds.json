@@ -503,6 +503,11 @@
       "name": "Ministerie van VWS - The Netherlands",
       "url": "https://code.overheid.nl/MinVWS/fhir-package-feed/raw/branch/main/package-feed.xml",
       "errors": "wesselo|minvws_nl"
+    },   
+    {
+      "name": "Brazilian Ministry of Health - RNDS FHIR Packages",
+      "url": "https://fhir.saude.gov.br/package-feed.xml",
+      "errors": "cgiis.datasus|saude_gov_br"
     }
   ],
   "package-restrictions": [
