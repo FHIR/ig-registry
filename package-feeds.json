@@ -507,7 +507,7 @@
     {
       "name": "MEDI:CUS FHIR-Packages",
       "url": "https://medicuscloud.org/fhir/package-feed.xml",
-      "errors": "js|gefyra_de"
+      "errors": "ig|gefyra_de"
     }
   ],
   "package-restrictions": [
