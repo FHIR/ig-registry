@@ -5721,11 +5721,11 @@
     "ci-build" : "http://build.fhir.org/ig/HL7/Vulcan-schedule-ig",
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU2 Ballot",
-      "ig-version" : "2.0.0-ballot",
-      "package" : "hl7.fhir.uv.vulcan-schedule#2.0.0-ballot",
+      "name" : "STU2 Preview",
+      "ig-version" : "2.0.0-snapshot",
+      "package" : "hl7.fhir.uv.vulcan-schedule#2.0.0-snapshot",
       "fhir-version" : ["6.0.0"],
-      "url" : "http://hl7.org/fhir/uv/vulcan-schedule/2026May"
+      "url" : "http://hl7.org/fhir/uv/vulcan-schedule/2.0.0-202608-snapshot"
     }]
   },
   {
