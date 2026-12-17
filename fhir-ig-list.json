@@ -2706,11 +2706,11 @@
     "language" : ["en"],
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU 4 Ballot",
-      "ig-version" : "4.0.0-ballot",
-      "package" : "hl7.fhir.uv.bulkdata#4.0.0-ballot",
+      "name" : "STU 4",
+      "ig-version" : "4.0.0",
+      "package" : "hl7.fhir.uv.bulkdata#4.0.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://hl7.org/fhir/uv/bulkdata/4.0.0-202609-ballot"
+      "url" : "http://hl7.org/fhir/uv/bulkdata/4.0.0"
     }]
   },
   {
@@ -10950,7 +10950,6 @@
     }]
   },
   {
-
     "name" : "eHealth FHIR Glucose Monitoring Profiles for Belgium",
     "category" : "National Base",
     "npm-name" : "hl7.fhir.be.glucose-monitoring",
@@ -10965,7 +10964,7 @@
     "editions" : [{
       "name" : "Trial Use",
       "ig-version" : "1.0.0",
-	  "package" : "hl7.fhir.be.glucose-monitoring#1.0.0",
+      "package" : "hl7.fhir.be.glucose-monitoring#1.0.0",
       "fhir-version" : ["4.0.1"],
       "url" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/1.0.0"
     }]
