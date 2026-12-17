@@ -9024,11 +9024,11 @@
     "ci-build" : "http://build.fhir.org/ig/HL7/fhir-omop-ig",
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU 1 Ballot",
-      "ig-version" : "2.0.0-ballot",
-      "package" : "hl7.fhir.uv.omop#2.0.0-ballot",
+      "name" : "STU 1",
+      "ig-version" : "2.0.0",
+      "package" : "hl7.fhir.uv.omop#2.0.0",
       "fhir-version" : ["5.0.0"],
-      "url" : "http://hl7.org/fhir/uv/omop/2.0.0-202609-ballot"
+      "url" : "http://hl7.org/fhir/uv/omop/2.0.0"
     }]
   },
   {
