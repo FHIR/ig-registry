@@ -10988,5 +10988,25 @@
       "fhir-version" : ["4.0.1"],
       "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/1.0.0"
     }]
+  },
+  {
+    "name" : "MII Implementation Guide Soziodemographie",
+    "category" : "Research",
+    "npm-name" : "de.medizininformatikinitiative.kerndatensatz.soziodemographie",
+    "description" : "Implementation Guide for the Medical Informatics Initiative Core Dataset module Sociodemographic Data (Soziodemographie).",
+    "authority" : "Medical Informatics Initiative (MII)",
+    "country" : "de",
+    "history" : "https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/history.html",
+    "language" : ["en", "de"],
+    "canonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie",
+    "ci-build" : "https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/branches/main",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "2027",
+      "ig-version" : "2027.0.0",
+      "package" : "de.medizininformatikinitiative.kerndatensatz.soziodemographie#2027.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://medizininformatik-initiative.github.io/kerndatensatz-soziodemographie/2027.0.0"
+    }]
   }]
 }
