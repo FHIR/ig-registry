@@ -2131,10 +2131,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Release",
-      "ig-version" : "3.7.0",
-      "package" : "hl7.fhir.dk.core#3.7.0",
+      "ig-version" : "3.8.0",
+      "package" : "hl7.fhir.dk.core#3.8.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://hl7.dk/fhir/core/3.7.0"
+      "url" : "http://hl7.dk/fhir/core/3.8.0"
     }]
   },
   {
@@ -2706,11 +2706,11 @@
     "language" : ["en"],
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU 4 Ballot",
-      "ig-version" : "4.0.0-ballot",
-      "package" : "hl7.fhir.uv.bulkdata#4.0.0-ballot",
+      "name" : "STU 4",
+      "ig-version" : "4.0.0",
+      "package" : "hl7.fhir.uv.bulkdata#4.0.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://hl7.org/fhir/uv/bulkdata/4.0.0-202609-ballot"
+      "url" : "http://hl7.org/fhir/uv/bulkdata/4.0.0"
     }]
   },
   {
@@ -4905,10 +4905,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Trial Use",
-      "ig-version" : "2.2.0",
-      "package" : "hl7.fhir.be.core#2.2.0",
+      "ig-version" : "2.3.0",
+      "package" : "hl7.fhir.be.core#2.3.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/core/2.2.0"
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/core/2.3.0"
     }]
   },
   {
@@ -4925,10 +4925,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Trial Use",
-      "ig-version" : "1.0.0",
-      "package" : "hl7.fhir.be.patient-care#1.0.0",
+      "ig-version" : "1.2.0",
+      "package" : "hl7.fhir.be.patient-care#1.2.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/1.0.0"
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/1.2.0"
     }]
   },
   {
@@ -5005,10 +5005,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Trial Use",
-      "ig-version" : "1.4.0",
-      "package" : "hl7.fhir.be.core-clinical#1.4.0",
+      "ig-version" : "1.5.0",
+      "package" : "hl7.fhir.be.core-clinical#1.5.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.4.0"
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/core-clinical/1.5.0"
     }]
   },
   {
@@ -5114,10 +5114,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Trial Use",
-      "ig-version" : "1.2.1",
-      "package" : "hl7.fhir.be.allergy#1.2.1",
+      "ig-version" : "1.3.0",
+      "package" : "hl7.fhir.be.allergy#1.3.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/allergy/1.2.1"
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/allergy/1.3.0"
     }]
   },
   {
@@ -5298,11 +5298,11 @@
     "canonical" : "https://nhicore.nhi.gov.tw/empd",
     "ci-build" : "https://build.fhir.org/ig/TWNHIFHIR/empd",
     "editions" : [{
-      "name" : "STU0.2.2",
-      "ig-version" : "0.2.2",
-      "package" : "tw.gov.mohw.nhi.empd#0.2.2",
+      "name" : "STU0.2.3",
+      "ig-version" : "0.2.3",
+      "package" : "tw.gov.mohw.nhi.empd#0.2.3",
       "fhir-version" : ["4.0.1"],
-      "url" : "https://nhicore.nhi.gov.tw/empd/0.2.2"
+      "url" : "https://nhicore.nhi.gov.tw/empd/0.2.3"
     }]
   },
   {
@@ -5721,11 +5721,11 @@
     "ci-build" : "http://build.fhir.org/ig/HL7/Vulcan-schedule-ig",
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU2 Ballot",
-      "ig-version" : "2.0.0-ballot",
-      "package" : "hl7.fhir.uv.vulcan-schedule#2.0.0-ballot",
+      "name" : "STU2 Preview",
+      "ig-version" : "2.0.0-snapshot",
+      "package" : "hl7.fhir.uv.vulcan-schedule#2.0.0-snapshot",
       "fhir-version" : ["6.0.0"],
-      "url" : "http://hl7.org/fhir/uv/vulcan-schedule/2026May"
+      "url" : "http://hl7.org/fhir/uv/vulcan-schedule/2.0.0-202608-snapshot"
     }]
   },
   {
@@ -9024,11 +9024,11 @@
     "ci-build" : "http://build.fhir.org/ig/HL7/fhir-omop-ig",
     "product" : ["fhir"],
     "editions" : [{
-      "name" : "STU 1 Ballot",
-      "ig-version" : "2.0.0-ballot",
-      "package" : "hl7.fhir.uv.omop#2.0.0-ballot",
+      "name" : "STU 1",
+      "ig-version" : "2.0.0",
+      "package" : "hl7.fhir.uv.omop#2.0.0",
       "fhir-version" : ["5.0.0"],
-      "url" : "http://hl7.org/fhir/uv/omop/2.0.0-202609-ballot"
+      "url" : "http://hl7.org/fhir/uv/omop/2.0.0"
     }]
   },
   {
@@ -10592,6 +10592,26 @@
     }]
   },
   {
+    "name" : "HL7 FHIR Implementation Guide: DK Hackathons",
+    "category" : "Hackathons",
+    "npm-name" : "hl7.fhir.dk.hackathons",
+    "description" : "A FHIR Implementation Guide for the Danish Hackathons community.",
+    "authority" : "HL7 Denmark",
+    "country" : "dk",
+    "history" : "http://hl7.dk/fhir/hackathons/history.html",
+    "language" : ["en"],
+    "canonical" : "http://hl7.dk/fhir/hackathons",
+    "ci-build" : "http://build.fhir.org/ig/hl7dk/dk-hackathons",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Release",
+      "ig-version" : "1.0.3",
+      "package" : "hl7.fhir.dk.hackathons#1.0.3",
+      "fhir-version" : ["4.0.1"],
+      "url" : "http://hl7.dk/fhir/hackathons/1.0.3"
+    }]
+  },
+  {
     "name" : "Generic Building Block IG NL",
     "category" : "National Base",
     "npm-name" : "nictiz.nl.gbb",
@@ -10927,6 +10947,46 @@
       "package" : "hl7.fhir.uv.molecular-definition-data-types#1.0.0-ballot1",
       "fhir-version" : ["6.0.0"],
       "url" : "http://hl7.org/fhir/uv/molecular-definition-data-types/1.0.0-202701-ballot1"
+    }]
+  },
+  {
+    "name" : "eHealth FHIR Glucose Monitoring Profiles for Belgium",
+    "category" : "National Base",
+    "npm-name" : "hl7.fhir.be.glucose-monitoring",
+    "description" : "eHealth FHIR Glucose Monitoring Profiles for Belgium",
+    "authority" : "eHealth Platform (BE)",
+    "country" : "be",
+    "history" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/history.html",
+    "language" : ["en"],
+    "canonical" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring",
+    "ci-build" : "http://build.fhir.org/ig/hl7-be/glucose-monitoring",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Trial Use",
+      "ig-version" : "1.0.0",
+      "package" : "hl7.fhir.be.glucose-monitoring#1.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/1.0.0"
+    }]
+  },
+  {
+    "name" : "eHealth Terminology package for Belgium",
+    "category" : "National Base",
+    "npm-name" : "hl7.fhir.be.terminology",
+    "description" : "eHealth FHIR Terminology package for Belgium",
+    "authority" : "eHealth Platform (BE)",
+    "country" : "be",
+    "history" : "https://www.ehealth.fgov.be/standards/fhir/terminology/history.html",
+    "language" : ["en"],
+    "canonical" : "https://www.ehealth.fgov.be/standards/fhir/terminology",
+    "ci-build" : "http://build.fhir.org/ig/hl7-be/terminology",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Trial Use",
+      "ig-version" : "1.0.0",
+      "package" : "hl7.fhir.be.terminology#1.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/1.0.0"
     }]
   }]
 }
