@@ -6422,10 +6422,10 @@
     "product" : ["fhir"],
     "editions" : [{
       "name" : "Releases",
-      "ig-version" : "2.4.0",
-      "package" : "kl.dk.fhir.term#2.4.0",
+      "ig-version" : "3.0.0",
+      "package" : "kl.dk.fhir.term#3.0.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://fhir.kl.dk/term/2.4.0"
+      "url" : "http://fhir.kl.dk/term/3.0.0"
     }]
   },
   {
@@ -6458,14 +6458,14 @@
     "history" : "http://fhir.kl.dk/gateway/history.html",
     "language" : ["en"],
     "canonical" : "http://fhir.kl.dk/gateway",
-    "product" : ["fhir"],
     "ci-build" : "http://build.fhir.org/ig/hl7dk/kl-gateway/branches/main",
+    "product" : ["fhir"],
     "editions" : [{
       "name" : "Releases",
-      "ig-version" : "1.2.0",
-      "package" : "kl.dk.fhir.gateway#1.2.0",
+      "ig-version" : "2.0.0",
+      "package" : "kl.dk.fhir.gateway#2.0.0",
       "fhir-version" : ["4.0.1"],
-      "url" : "http://fhir.kl.dk/gateway/1.2.0"
+      "url" : "http://fhir.kl.dk/gateway/2.0.0"
     }]
   },
   {
