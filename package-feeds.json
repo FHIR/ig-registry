@@ -513,6 +513,10 @@
       "name": "MEDI:CUS FHIR-Packages",
       "url": "https://medicuscloud.org/fhir/package-feed.xml",
       "errors": "ig|gefyra_de"
+    },
+	     {
+      "name": "OncoFHIR Practice",
+      "url": "https://oncofhir.dev/fhir/package-feed.xml"
     }
   ],
   "package-restrictions": [
@@ -737,6 +741,10 @@
     {
       "mask": "de.medicuscloud.*",
       "feeds": [ "https://medicuscloud.org/fhir/package-feed.xml" ]
+    },
+	   {
+      "mask": "dev.oncofhir.*",
+      "feeds": [ "https://oncofhir.dev/fhir/package-feed.xml" ]
     }
   ]
 
