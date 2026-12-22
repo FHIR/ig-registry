@@ -305,6 +305,11 @@
       "errors": "gabriel_kleinoscheg|elga_gv_at"
     },
     {
+      "name": "ELGA TerminoloGit",
+      "url": "https://gitlab.com/api/v4/projects/85791078/packages/generic/feed/current/package-feed.xml",
+      "errors": "fhir|elga_gv_at"
+    },
+    {
       "name": "FHIR Implementation Guide for Ayushman Bharat Digital Mission",
       "url": "https://nrces.in/ndhm/package-feed.xml",
       "errors": "ABDM|NRCeS"
@@ -636,6 +641,10 @@
     {
       "mask": "hl7.fhir.it.*",
       "feeds": [ "http://hl7.it/fhir/package-feed.xml" ]
+    },
+    {
+      "mask": "hl7.at.fhir.terminologit.*",
+      "feeds": [ "https://gitlab.com/api/v4/projects/85791078/packages/generic/feed/current/package-feed.xml" ]
     },
     {
       "mask": "hl7.at.fhir.gkl.*",
