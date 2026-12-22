@@ -470,6 +470,11 @@
       "errors": "julian_sass|charite_de"
     },
     {
+      "name": "Medical Informatics Initiative (MII) Core Data Set Sociodemographic Data",
+      "url": "https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatz-soziodemographie/gh-pages/package-feed.xml",
+      "errors": "margaux_gatrio|charite_de"
+    },
+    {
       "name": "Australian Digital Health Agency",
       "url": "https://github.com/AuDigitalHealth/adha-fhir-packages/blob/main/package-feed.xml?raw=true",
       "errors": "help|digitalhealth_gov_au"
@@ -704,6 +709,10 @@
     {
       "mask": "de.medizininformatikinitiative.kerndatensatz.base",
       "feeds": ["https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatz-basis/gh-pages/package-feed.xml"]
+    },
+    {
+      "mask": "de.medizininformatikinitiative.kerndatensatz.soziodemographie",
+      "feeds": ["https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatz-soziodemographie/gh-pages/package-feed.xml"]
     },
     {
       "mask": "dvmd.kdl.r4",
