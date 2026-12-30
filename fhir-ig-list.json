@@ -10872,6 +10872,65 @@
     }]
   },
   {
+    "name" : "REPM IG",
+    "category" : "National Base",
+    "npm-name" : "br.gov.saude.repm.fhir",
+    "description" : "Brazilian FHIR Implementation Guide for the Registro Eletrônico de Prescrição de Medicamentos (REPM). It specifies how to exchange electronic medication prescriptions through the RNDS.",
+    "authority" : "Ministério da Saúde do Brasil",
+    "country" : "br",
+    "history" : "https://fhir.saude.gov.br/repm/history.html",
+    "language" : ["pt-BR"],
+    "canonical" : "https://fhir.saude.gov.br/repm",
+    "ci-build" : "https://fhir.saude.gov.br/repm",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Release 1.0.0",
+      "ig-version" : "1.0.0",
+      "package" : "br.gov.saude.repm.fhir#1.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://fhir.saude.gov.br/repm"
+    }]
+  },
+  {
+    "name" : "CMD IG",
+    "category" : "National Base",
+    "npm-name" : "br.gov.saude.cmd.fhir",
+    "description" : "Brazilian FHIR Implementation Guide for the Conjunto Mínimo de Dados (CMD). It defines the minimum set of data for reporting healthcare encounters through the RNDS.",
+    "authority" : "Ministério da Saúde do Brasil",
+    "country" : "br",
+    "history" : "https://fhir.saude.gov.br/cmd/history.html",
+    "language" : ["pt-BR"],
+    "canonical" : "https://fhir.saude.gov.br/cmd",
+    "ci-build" : "https://fhir.saude.gov.br/cmd",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Release 1.0.0",
+      "ig-version" : "1.0.0",
+      "package" : "br.gov.saude.cmd.fhir#1.0.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://fhir.saude.gov.br/cmd"
+    }]
+  },
+  {
+    "name" : "Terminologias do Brasil (TerminologiaBrasil)",
+    "category" : "Terminology",
+    "npm-name" : "br.gov.saude.terminologia.fhir",
+    "description" : "Brazilian FHIR Implementation Guide for the CodeSystems and ValueSets referenced by implementation guides published by the Brazilian Ministry of Health.",
+    "authority" : "Ministério da Saúde do Brasil",
+    "country" : "br",
+    "history" : "https://terminologia.saude.gov.br/fhir/history.html",
+    "language" : ["pt-BR"],
+    "canonical" : "https://terminologia.saude.gov.br/fhir",
+    "product" : ["fhir"],
+    "editions" : [{
+      "name" : "Release 1.1.0",
+      "ig-version" : "1.1.0",
+      "package" : "br.gov.saude.terminologia.fhir#1.1.0",
+      "fhir-version" : ["4.0.1"],
+      "url" : "https://terminologia.saude.gov.br/fhir"
+    }]
+  },
+  {
     "name" : "US Behavioral Health Profiles",
     "category" : "Care Management",
     "npm-name" : "fhir.onc.bhp",
